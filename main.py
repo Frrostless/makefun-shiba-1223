@@ -1,4 +1,4 @@
-"""One Paw, Perfect Rosetta — entry for Shiba Barista Latte Art Sprint.
+"""Surgical Precision, Extra Foam — entry for Shiba Barista Latte Art Sprint.
 
 Writes the bundled picture to $MAKEFUN_OUTPUT_DIR/entry.png
 (or /output/entry.png when the variable is unset).
@@ -10,7 +10,7 @@ import shutil
 import struct
 import sys
 
-TITLE = "One Paw, Perfect Rosetta"
+TITLE = "Surgical Precision, Extra Foam"
 MAX_BYTES = 1_048_576
 EXPECTED = (1024, 1024)
 

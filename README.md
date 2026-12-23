@@ -1,4 +1,4 @@
-# One Paw, Perfect Rosetta
+# Surgical Precision, Extra Foam
 
 Entry by Lime for [Shiba Barista Latte Art Sprint](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f).
 
