@@ -3,6 +3,7 @@
 Writes the bundled picture to $MAKEFUN_OUTPUT_DIR/entry.png
 (or /output/entry.png when the variable is unset).
 The picture is a 1024x1024 JPEG, within the 1 MiB gate.
+Champion scene: the focused pour lands as a tiny Shiba face in the cup.
 """
 
 import os
